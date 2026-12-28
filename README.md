@@ -1,118 +1,36 @@
-<div align="center">
-
-# Hi 👋, I'm Praduman Dwivedi
-
-### 🚀 Java Developer | DSA Enthusiast | AKTU B.Tech CSE
-
-![Profile Views](https://komarev.com/ghpvc/?username=Prad1208&color=brightgreen&style=flat)
-
-</div>
-
----
-
-## 👨‍💻 About Me
-
-- 🎓 B.Tech CSE Student at **AKTU affiliated Galgotias College of Engineering & Technology** 
-- 🌱 Currently mastering **Java DSA**. **SQL**, **React** & **Spring Framework i.e. Spring and SpringBoot**
-- 💼 Working on **Personal Development and Career Growth** 
-- 🧠 Active problem-solver on **LeetCode, GFG & Codeforces**
-- 🎓 B.Tech CSE Student at **AKTU affiliated Galgotias College of Engineering & Technology**
-- Eudaimonia🎯
-
----
-
-## 🔗 Connect with Me
-
-<p align="left">
-
-<a href="mailto:pradumandwivedi1208@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://m.facebook.com/profile.php?id=61561684799194">
-<img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/>
-</a>
-
-<a href="https://www.instagram.com/fleek_dwiv">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-</a>
-
-<a href="https://x.com/fleek_dwiv">
-<img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"/>
-</a>
-
-<br>
-
-<a href="https://leetcode.com/u/PradumanDwivedi/">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-</a>
-
-<a href="https://github.com/Prad1208">
-<img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://www.geeksforgeeks.org/profile/fleekdwiv">
-<img src="https://img.shields.io/badge/GeeksForGeeks-Profile-brightgreen?style=for-the-badge&logo=geeksforgeeks&logoColor=white"/>
-</a>
-
-<a href="https://codeforces.com/profile/fleek_dwiv">
-<img src="https://img.shields.io/badge/Codeforces-445F9D?style=for-the-badge&logo=codeforces&logoColor=white"/>
-</a>
-
+<p align="center">
+  <img src="assets/hero.svg" width="100%" alt="Praduman Dwivedi. Java Developer / Backend / AI/ML Enthusiast / DSA.">
 </p>
 
----
-
-## 🛠️ Tech Stack
-
-<p align="left">
-
-<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-
+<p align="center">
+  <img src="assets/about.svg" width="100%" alt="Building backend and AI projects. Solving DSA problems in Java. Always learning. Always building. B.Tech CSE (AI &amp; ML) student at Galgotias College of Engineering and Technology. Learning Spring Boot, React and full-stack development, and practising problem-solving. Right now: exploring Java, DSA and Generative AI.">
 </p>
 
----
+<p align="center">
+  <a href="https://leetcode.com/u/PradumanDwivedi/"><img src="assets/link-1.svg" width="19%" alt="LeetCode PradumanDwivedi"></a>
+  <a href="https://www.geeksforgeeks.org/profile/fleekdwiv"><img src="assets/link-2.svg" width="19%" alt="GeeksforGeeks fleekdwiv"></a>
+  <a href="https://codeforces.com/profile/fleek_dwiv"><img src="assets/link-3.svg" width="19%" alt="Codeforces fleek_dwiv"></a>
+  <a href="https://www.linkedin.com/in/praduman-dwivedi-63b516379/"><img src="assets/link-4.svg" width="19%" alt="LinkedIn praduman-dwivedi"></a>
+  <a href="https://x.com/fleek_dwiv"><img src="assets/link-5.svg" width="19%" alt="X @fleek_dwiv"></a>
+</p>
 
-## LeetCode 🧠 Stats
+<p align="center">
+  <img src="assets/header-work.svg" width="100%" alt="Featured work">
+</p>
 
-<div align="center">
+<p align="center">
+  <a href="https://github.com/Prad1208/JOBS-24-"><img src="assets/project-1.svg" width="49%" alt="JOBS-24-: AI-assisted job application tracker with JWT auth and Gemini AI."></a>
+  <a href="https://github.com/Prad1208/FitTrack"><img src="assets/project-2.svg" width="49%" alt="FitTrack: AI-powered fitness and nutrition tracker built with Spring Boot."></a>
+</p>
 
-![LeetCode Stats](https://leetcard.jacoblin.cool/PradumanDwivedi?theme=dark&font=baloo&ext=heatmap)
+<p align="center">
+  <img src="assets/tools.svg" width="100%" alt="Tools I use: java, py, c, js, spring, hibernate, react, html, css, tailwind, mysql, git, github, docker, idea">
+</p>
 
-</div>
+<p align="center">
+  <img src="profile/city-3d.svg" width="100%" alt="Prad1208's last 12 months of contributions as an animated 3D city, one building per day, with commits, pull requests, stars, forks, repos, best streak and top languages. Updated daily.">
+</p>
 
----
-
-## GFG 🌿 Stats
-
-<div align="center">
-
-<a href="https://www.geeksforgeeks.org/profile/fleekdwiv">
-<img src="https://img.shields.io/badge/GeeksForGeeks-fleekdwiv-darkgreen?style=for-the-badge&logo=geeksforgeeks&logoColor=white"/>
-</a>
-
-</div>
-
----
-
-## Codeforces ⚔️ Profile
-
-<div align="center">
-
-<a href="https://codeforces.com/profile/fleek_dwiv">
-<img src="https://img.shields.io/badge/Codeforces-fleek__dwiv-445F9D?style=for-the-badge&logo=codeforces&logoColor=white"/>
-</a>
-
-</div>
-
----
-
-
+<p align="center">
+  <img src="profile/fish.svg" width="100%" alt="Fish tank: a fish swims through the empty days of Prad1208's contribution graph and eats the food in them, while every day with contributions stays. Updated daily.">
+</p>

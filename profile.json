@@ -1,0 +1,85 @@
+{
+  "username": "Prad1208",
+  "name": "Praduman Dwivedi",
+  "accent": "#d7ff3c",
+  "roles": [
+    "Java Developer",
+    "Backend",
+    "AI/ML Enthusiast",
+    "DSA"
+  ],
+  "chips": [
+    "@Prad1208",
+    "class of 2028"
+  ],
+  "headlines": [
+    "Building backend and AI projects.",
+    "Solving DSA problems in Java.",
+    "Always learning. Always building."
+  ],
+  "about": "B.Tech CSE (AI & ML) student at Galgotias College of Engineering and Technology. Learning Spring Boot, React and full-stack development, and practising problem-solving.",
+  "links": [
+    {
+      "kind": "leetcode",
+      "label": "LeetCode",
+      "handle": "PradumanDwivedi",
+      "url": "https://leetcode.com/u/PradumanDwivedi/"
+    },
+    {
+      "kind": "gfg",
+      "label": "GeeksforGeeks",
+      "handle": "fleekdwiv",
+      "url": "https://www.geeksforgeeks.org/profile/fleekdwiv"
+    },
+    {
+      "kind": "codeforces",
+      "label": "Codeforces",
+      "handle": "fleek_dwiv",
+      "url": "https://codeforces.com/profile/fleek_dwiv"
+    },
+    {
+      "kind": "linkedin",
+      "label": "LinkedIn",
+      "handle": "praduman-dwivedi",
+      "url": "https://www.linkedin.com/in/praduman-dwivedi-63b516379/"
+    },
+    {
+      "kind": "x",
+      "label": "X",
+      "handle": "@fleek_dwiv",
+      "url": "https://x.com/fleek_dwiv"
+    }
+  ],
+  "projects": [
+    {
+      "repo": "JOBS-24-",
+      "description": "AI-assisted job application tracker with JWT auth and Gemini AI.",
+      "language": "Java",
+      "language_color": "#b07219"
+    },
+    {
+      "repo": "FitTrack",
+      "description": "AI-powered fitness and nutrition tracker built with Spring Boot.",
+      "language": "Java",
+      "language_color": "#b07219"
+    }
+  ],
+  "tools": [
+    "java",
+    "py",
+    "c",
+    "js",
+    "spring",
+    "hibernate",
+    "react",
+    "html",
+    "css",
+    "tailwind",
+    "mysql",
+    "git",
+    "github",
+    "docker",
+    "idea"
+  ],
+  "now": "exploring Java, DSA and Generative AI."
+}
